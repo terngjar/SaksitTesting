@@ -1,0 +1,50 @@
+@SaksitTest.Server_HostAddress = http://localhost:5125
+
+
+GET {{SaksitTest.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# ตัวอย่างการทดสอบอ่านไฟล์ Excel (FAASTTest.xlsx, Sheet1) ด้วย POST และส่ง object
+POST {{SaksitTest.Server_HostAddress}}/api/excel/excel-analysis
+Content-Type: application/json
+Accept: application/json
+
+{
+  "fileName": "FAASTTest.xlsx",
+  "sheetName": "Sheet1"
+}   
+
+
+###
+# ตัวอย่างการทดสอบอ่านไฟล์ Excel (New Microsoft Excel Worksheet.xlsx, Sheet1) ด้วย POST และส่ง object
+POST {{SaksitTest.Server_HostAddress}}/api/excel/read
+Content-Type: application/json
+Accept: application/json
+
+{
+  "fileName": "New Microsoft Excel Worksheet.xlsx",
+  "sheetName": "Sheet1"
+}
+
+###
+
+# ตัวอย่างการสร้าง Table จากไฟล์ FAASTTest_work.json
+POST {{SaksitTest.Server_HostAddress}}/api/table/create
+Content-Type: application/json
+Accept: application/json
+
+{
+  "fileName": "FAASTTest_work.json"
+}
+### Test Excel Import API
+POST {{SaksitTest.Server_HostAddress}}/api/ExcelImport/import
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="testdata.xlsx"
+Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+
+< ./testdata.xlsx
+--WebAppBoundary--

@@ -1,0 +1,25 @@
+@SaksitTest.Server_HostAddress = http://localhost:5125
+
+
+# ตัวอย่างการทดสอบอ่านไฟล์ Excel (FAASTTest.xlsx, Sheet1) ด้วย POST และส่ง object
+POST {{SaksitTest.Server_HostAddress}}/api/excel/read
+Content-Type: application/json
+Accept: application/json
+
+{
+  "fileName": "FAASTTest.xlsx",
+  "sheetName": "Sheet1"
+}
+
+###
+# ตัวอย่างการทดสอบอ่านไฟล์ Excel (New Microsoft Excel Worksheet.xlsx, Sheet1) ด้วย POST และส่ง object
+POST {{SaksitTest.Server_HostAddress}}/api/excel/read
+Content-Type: application/json
+Accept: application/json
+
+{
+  "fileName": "New Microsoft Excel Worksheet.xlsx",
+  "sheetName": "Sheet1"
+}
+
+###

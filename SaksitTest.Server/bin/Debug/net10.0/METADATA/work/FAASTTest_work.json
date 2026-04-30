@@ -1,0 +1,97 @@
+{
+  "Name": "FAASTTest_Sheet1",
+  "TableName": "faasttest_sheet1",
+  "WorkHeaders": [
+    {
+      "Name": "Scenario",
+      "Type": 1,
+      "ColumnName": "scenario",
+      "IsBlank": "false",
+      "IsBoolean": "false",
+      "IsNumber": "false",
+      "IsText": "true",
+      "IsError": "false",
+      "IsDateTime": "false",
+      "IsTimeSpan": "false",
+      "IsUnifiedNumber": "false"
+    },
+    {
+      "Name": "Case Id",
+      "Type": 1,
+      "ColumnName": "case_id",
+      "IsBlank": "false",
+      "IsBoolean": "false",
+      "IsNumber": "false",
+      "IsText": "true",
+      "IsError": "false",
+      "IsDateTime": "false",
+      "IsTimeSpan": "false",
+      "IsUnifiedNumber": "false"
+    },
+    {
+      "Name": "Transaction Number",
+      "Type": 1,
+      "ColumnName": "transaction_number",
+      "IsBlank": "false",
+      "IsBoolean": "false",
+      "IsNumber": "false",
+      "IsText": "true",
+      "IsError": "false",
+      "IsDateTime": "false",
+      "IsTimeSpan": "false",
+      "IsUnifiedNumber": "false"
+    },
+    {
+      "Name": "TransactionDatetime",
+      "Type": 2,
+      "ColumnName": "transactiondatetime",
+      "IsBlank": "false",
+      "IsBoolean": "false",
+      "IsNumber": "false",
+      "IsText": "false",
+      "IsError": "false",
+      "IsDateTime": "true",
+      "IsTimeSpan": "false",
+      "IsUnifiedNumber": "true"
+    },
+    {
+      "Name": "TransactionTypeCode",
+      "Type": 1,
+      "ColumnName": "transactiontypecode",
+      "IsBlank": "false",
+      "IsBoolean": "false",
+      "IsNumber": "false",
+      "IsText": "true",
+      "IsError": "false",
+      "IsDateTime": "false",
+      "IsTimeSpan": "false",
+      "IsUnifiedNumber": "false"
+    },
+    {
+      "Name": "AccountNumber",
+      "Type": 1,
+      "ColumnName": "accountnumber",
+      "IsBlank": "false",
+      "IsBoolean": "false",
+      "IsNumber": "false",
+      "IsText": "true",
+      "IsError": "false",
+      "IsDateTime": "false",
+      "IsTimeSpan": "false",
+      "IsUnifiedNumber": "false"
+    },
+    {
+      "Name": "Amount",
+      "Type": 0,
+      "ColumnName": "amount",
+      "IsBlank": "false",
+      "IsBoolean": "false",
+      "IsNumber": "true",
+      "IsText": "false",
+      "IsError": "false",
+      "IsDateTime": "false",
+      "IsTimeSpan": "false",
+      "IsUnifiedNumber": "true"
+    }
+  ]
+}

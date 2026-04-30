@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:56657",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "D:\\Project\\SaksitTesting\\SaksitTest.Server\\..\\saksittest.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

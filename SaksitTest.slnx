@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="saksittest.client/saksittest.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SaksitTest.Server/SaksitTest.Server.csproj" />
+</Solution>

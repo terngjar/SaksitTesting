@@ -1,0 +1,2 @@
+D:\Project\SaksitTest\saksittest.client\obj\Debug\saksittest.client.esproj.CoreCompileInputs.cache
+D:\Project\SaksitTesting\saksittest.client\obj\Debug\saksittest.client.esproj.CoreCompileInputs.cache
